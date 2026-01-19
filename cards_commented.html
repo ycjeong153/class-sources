@@ -1,0 +1,33 @@
+<!DOCTYPE html>                              <!-- Declares this is an HTML5 document -->
+<html>                                       <!-- Root element of the HTML page -->
+<head>                                       <!-- Contains metadata and styles -->
+    <style>                                  <!-- CSS styling section -->
+        .card {                              /* Style rules for elements with class "card" */
+            display: inline-block;           /* Cards sit side by side horizontally */
+            width: 60px;                     /* Card width is 60 pixels */
+            height: 80px;                    /* Card height is 80 pixels */
+            margin: 10px;                    /* 10 pixel spacing around each card */
+            border: 2px solid #333;          /* Dark gray 2 pixel border */
+            text-align: center;              /* Center the number horizontally */
+            line-height: 80px;               /* Center the number vertically (same as height) */
+            font-size: 24px;                 /* Large font for the number */
+        }
+    </style>
+</head>
+<body>                                       <!-- Visible content of the page -->
+    <button onclick="draw()">Draw 5 Cards</button>  <!-- Button that calls draw() when clicked -->
+    <div id="cards"></div>                   <!-- Empty container where cards will appear -->
+    <script>                                 <!-- JavaScript code section -->
+        function draw() {                    // Function that runs when button is clicked
+            let nums = [], html = '';        // nums: array to store random numbers, html: string to build card HTML
+            while (nums.length < 5) {        // Keep looping until we have 5 unique numbers
+                let n = Math.ceil(Math.random() * 10);  // Generate random number 1-10
+                if (!nums.includes(n))       // If number is not already in array
+                    nums.push(n);            // Add it to the array
+            }
+            nums.forEach(n => html += `<div class="card">${n}</div>`);  // Build HTML string for each card
+            document.getElementById('cards').innerHTML = html;          // Insert cards into the page
+        }
+    </script>
+</body>
+</html>

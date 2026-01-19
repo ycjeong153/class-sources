@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .card { display: inline-block; width: 60px; height: 80px; margin: 10px; border: 2px solid #333; text-align: center; line-height: 80px; font-size: 24px; }
+    </style>
+</head>
+<body>
+    <button onclick="draw()">Draw 5 Cards</button>
+    <div id="cards"></div>
+    <script>
+        function draw() {
+            let nums = [], html = '';
+            while (nums.length < 5) { let n = Math.ceil(Math.random() * 10); if (!nums.includes(n)) nums.push(n); }
+            nums.forEach(n => html += `<div class="card">${n}</div>`);
+            document.getElementById('cards').innerHTML = html;
+        }
+        
+    </script>
+</body>
+</html>

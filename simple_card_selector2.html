@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Selector</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+            min-height: 120px;
+            align-items: center;
+        }
+
+        .card {
+            width: 200px;
+            height: 300px;
+            background: linear-gradient(145deg, #667eea, #764ba2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 25px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #5568d3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Card Selector</h1>
+        <div class="cards" id="cards"></div>
+        <button onclick="selectCards()">Select 5 Cards</button>
+    </div>
+
+    <script>
+        let startCard = 1;
+        
+        function selectCards() {
+            const cardsDiv = document.getElementById('cards');
+            cardsDiv.innerHTML = '';
+            
+            // Select 5 cards starting from startCard
+            for (let i = 0; i < 5; i++) {
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.textContent = startCard + i;
+                cardsDiv.appendChild(card);
+            }
+            
+            // Move to next set of 5 cards
+            startCard += 5;
+            
+            // Reset to 1 if we go past 10
+            if (startCard > 10) {
+                startCard = 1;
+            }
+        }
+    </script>
+</body>
+</html>

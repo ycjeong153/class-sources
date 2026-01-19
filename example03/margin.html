@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin 예제</title>
+<style>
+    body {
+        background-color: #f0f0f0;
+    }
+
+    .box {
+        background-color: #3498db;
+        color: white;
+        padding: 20px;
+        width: 200px;
+        text-align: center;
+    }
+
+    /* margin 개별 설정 */
+    .box1 {
+        margin-top: 20px;
+        margin-right: 30px;
+        margin-bottom: 40px;
+        margin-left: 50px;
+    }
+
+    /* margin 축약형 - 4개 값 (상 우 하 좌) */
+    .box2 {
+        margin: 10px 20px 30px 40px;
+    }
+
+    /* margin 축약형 - 2개 값 (상하 좌우) */
+    .box3 {
+        margin: 30px 50px;
+    }
+
+    /* margin 축약형 - 1개 값 (전체) */
+    .box4 {
+        margin: 40px;
+    }
+
+    /* margin auto - 가운데 정렬 */
+    .box5 {
+        margin: 20px auto;
+    }
+
+    /* margin 음수값 */
+    .box6 {
+        margin-top: -10px;
+        background-color: #e74c3c;
+    }
+
+    .container {
+        background-color: #ecf0f1;
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 2px dashed #95a5a6;
+    }
+
+    h2 {
+        color: #2c3e50;
+    }
+</style>
+</head>
+<body>
+    <h1>CSS Margin 예제</h1>
+
+    <h2>1. margin 개별 설정 (top:20, right:30, bottom:40, left:50)</h2>
+    <div class="container">
+        <div class="box box1">Box 1</div>
+    </div>
+
+    <h2>2. margin 축약형 4개 값 (10px 20px 30px 40px)</h2>
+    <div class="container">
+        <div class="box box2">Box 2</div>
+    </div>
+
+    <h2>3. margin 축약형 2개 값 (30px 50px)</h2>
+    <div class="container">
+        <div class="box box3">Box 3</div>
+    </div>
+
+    <h2>4. margin 축약형 1개 값 (40px)</h2>
+    <div class="container">
+        <div class="box box4">Box 4</div>
+    </div>
+
+    <h2>5. margin auto (가운데 정렬)</h2>
+    <div class="container">
+        <div class="box box5">Box 5</div>
+    </div>
+
+    <h2>6. margin 음수값 (위 박스와 겹침)</h2>
+    <div class="container">
+        <div class="box">기준 Box</div>
+        <div class="box box6">Box 6 (margin-top: -10px)</div>
+    </div>
+</body>
+</html>
