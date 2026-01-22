@@ -1,0 +1,10 @@
+https://api.openweathermap.org/data/2.5/weather?q=Seoul&units=metric&appid=d64258f3ba9e2fb9eaa2fe6d7297fe09
+
+my key
+9987eef2d6c9d579693a542bf42f86f3
+
+tn
+https://api.openweathermap.org/data/2.5/weather?q={도시}&appid={AP KEY}&units=metric
+
+
+https://axios-http.com/kr/docs/intro

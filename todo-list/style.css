@@ -1,0 +1,58 @@
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+h1 {
+    color: #333;
+    font-weight: bold;
+}
+
+.input-group {
+    max-width: 100%;
+}
+
+#todoInput {
+    border-radius: 5px 0 0 5px;
+}
+
+#addBtn {
+    border-radius: 0 5px 5px 0;
+}
+
+.table {
+    background-color: white;
+    text-align: center;
+}
+
+.table th {
+    background-color: #e9ecef;
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.todo-text {
+    text-align: left;
+}
+
+.todo-text.completed {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+.btn-complete {
+    font-size: 0.85rem;
+}
+
+.btn-delete {
+    font-size: 0.85rem;
+}
